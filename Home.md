@@ -14,6 +14,12 @@ README.md
 api/.env.local
 api/.env.testing
 api/.gitignore
+```
+
+ - storage/test
+   - [ ] Is it easy to separate production purpose, or test purpose ?
+
+```
 api/.psysh.php
 api/app/Adapter/Http/Controllers/BaseController.php
 api/app/Adapter/Http/Controllers/HomeController.php
@@ -49,6 +55,9 @@ api/app/UseCases/User/GetUser.php
 api/app/UseCases/User/Login.php
 api/app/UseCases/User/Register.php
 api/app/helpers.php
+```
+
+```
 api/bin/doctrine
 api/bin/migration
 api/bootstrap/psysh.php
@@ -79,6 +88,7 @@ api/docker/php/php.ini
 > mbstring.encoding_translation = Off
 > mbstring.detect_order = UTF-8,SJIS,EUC-JP,JIS,ASCII
 ```
+ - [ ] Why php.ini is located at api/docker/php/php.ini ? docker環境しばり？ではプロダクションのiniの配置は？
 
 ```
 api/migrations.php
@@ -91,8 +101,8 @@ api/psalm.xml
 api/public/index.php
 api/routes/api.php
 ```
-### api/tests
 
+### api/tests
 ```
 api/tests/Unit/Domain/User/Auth/AuthenticationServiceTest.php
 api/tests/Unit/Domain/User/UserTest.php
