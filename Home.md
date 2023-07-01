@@ -74,6 +74,13 @@ api/docker/php/php.ini
  - [ ] mbstring section setting, is really need?
 
 ```
+> [mbstring]
+> mbstring.language = Japanese
+> mbstring.encoding_translation = Off
+> mbstring.detect_order = UTF-8,SJIS,EUC-JP,JIS,ASCII
+```
+
+```
 api/migrations.php
 api/migrations/Version20230126154549.php
 ```
