@@ -1,6 +1,13 @@
-Todo & Questions
+## Done
+- [ ] 既存のQAをCIで実行 #1, #2
+- [ ] `README.md export-ignore` を外す #3
+- [ ] 初期導入に必要な `cp api/.env.local api/.env` #3
+- [ ] composer-require-checker を導入 #4
+- [ ] phpstan, phpstan-doctrine を導入 #7
 
-## misc
+## Todo & Questions
+
+### misc
 ```
 .gitattributes
 .gitignore
@@ -9,7 +16,7 @@ Makefile
 README.md
 ```
 
-## api
+### api
 ```
 api/.env.local
 api/.env.testing
@@ -71,7 +78,7 @@ api/config/redis.php
 api/config/session.php
 ```
 
-### api/docker
+#### api/docker
 ```
 api/docker/Dockerfile
 api/docker/php-fpm/php-fpm.conf
@@ -102,21 +109,24 @@ api/public/index.php
 api/routes/api.php
 ```
 
-### api/tests
+#### api/tests
 ```
 api/tests/Unit/Domain/User/Auth/AuthenticationServiceTest.php
 api/tests/Unit/Domain/User/UserTest.php
 ```
-##
+
+### docker-compose
 ```
 docker-compose.yml
 ```
-## mysql
+
+### mysql
 ```
 mysql/Dockerfile
 mysql/init/1_initialize.sh
 ```
-## nginx
+
+### nginx
 ```
 nginx/docker/nginx/nginx.conf
 ```
