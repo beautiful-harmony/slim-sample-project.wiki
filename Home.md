@@ -1,13 +1,16 @@
 Todo & Questions
 
 ## misc
+```
 .gitattributes
 .gitignore
 LICENSE
 Makefile
 README.md
+```
 
 ## api
+```
 api/.env.local
 api/.env.testing
 api/.gitignore
@@ -57,31 +60,46 @@ api/config/dependencies.php
 api/config/logger.php
 api/config/redis.php
 api/config/session.php
+```
 
 ### api/docker
+```
 api/docker/Dockerfile
 api/docker/php-fpm/php-fpm.conf
 api/docker/php-fpm/php-fpm.d/zz-docker.conf
 api/docker/php/php.ini
+```
+
  - [ ] Why `expose_php = Off` ?, is this not using nginx ?
  - [ ] mbstring section setting, is really need?
+
+```
 api/migrations.php
 api/migrations/Version20230126154549.php
+```
+
+```
 api/phpunit.xml.dist
 api/psalm.xml
 api/public/index.php
 api/routes/api.php
-
+```
 ### api/tests
+
+```
 api/tests/Unit/Domain/User/Auth/AuthenticationServiceTest.php
 api/tests/Unit/Domain/User/UserTest.php
-
+```
 ##
+```
 docker-compose.yml
-
+```
 ## mysql
+```
 mysql/Dockerfile
 mysql/init/1_initialize.sh
-
+```
 ## nginx
+```
 nginx/docker/nginx/nginx.conf
+```
