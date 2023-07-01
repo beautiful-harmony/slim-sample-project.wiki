@@ -2,8 +2,8 @@
 - [ ] 既存のQAをCIで実行 #1, #2
 - [ ] `README.md export-ignore` を外す #3
 - [ ] 初期導入に必要な `cp api/.env.local api/.env` #3
-- [ ] composer-require-checker を導入 #4
-- [ ] phpstan, phpstan-doctrine を導入 #7
+- [ ] composer-require-checker を導入 [#4](https://github.com/beautiful-harmony/slim-sample-project/pull/4)
+- [ ] phpstan, phpstan-doctrine を導入 [#7](https://github.com/beautiful-harmony/slim-sample-project/pull/7)
 
 ## Todo & Questions
 
@@ -28,7 +28,15 @@ api/.gitignore
 
 ```
 api/.psysh.php
+```
+
+```
 api/app/Adapter/Http/Controllers/BaseController.php
+```
+- [ ] abstractやインターフェイスではない？
+- [ ] psr-7を利用してるなら withAttributeで事足りる。。なので、BaseController はいらない
+
+```
 api/app/Adapter/Http/Controllers/HomeController.php
 api/app/Adapter/Http/Controllers/LoginController.php
 api/app/Adapter/Http/Controllers/UserController.php
