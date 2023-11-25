@@ -1,7 +1,7 @@
 ## Done
-- [ ] 既存のQAをCIで実行 #1, #2
-- [ ] `README.md export-ignore` を外す #3
-- [ ] 初期導入に必要な `cp api/.env.local api/.env` #3
+- [ ] 既存のQAをCIで実行 [#1](https://github.com/beautiful-harmony/slim-sample-project/pull/1), [#2](https://github.com/beautiful-harmony/slim-sample-project/pull/2)
+- [ ] `README.md export-ignore` を外す [#3](https://github.com/beautiful-harmony/slim-sample-project/pull/3)
+- [ ] 初期導入に必要な `cp api/.env.local api/.env` [#3](https://github.com/beautiful-harmony/slim-sample-project/pull/3)
 - [ ] composer-require-checker を導入 [#4](https://github.com/beautiful-harmony/slim-sample-project/pull/4)
 - [ ] phpstan, phpstan-doctrine を導入 [#7](https://github.com/beautiful-harmony/slim-sample-project/pull/7)
 
